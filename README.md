@@ -36,6 +36,6 @@ void main(){
 		}
 	}
 ```
-[![My Random Quote Collection](https://img.shields.io/static/v1?label=Check_My&message=Quote_Collection&color=%3Cblueviolet%3E)](https://asicoltd.github.io/asicoltd/quotes) 
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=asicoltd)](https://github.com/anuraghazra/github-readme-stats)
+![asicoltd's Stats](https://github-readme-stats.vercel.app/api?username=asicoltd&theme=tokyonight&show_icons=true&hide_border=true&count_private=true)
+![asicoltd's Streak](https://github-readme-streak-stats.herokuapp.com/?user=asicoltd&theme=tokyonight&hide_border=true)
+![asicoltd's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=asicoltd&theme=tokyonight&show_icons=true&hide_border=true&layout=compact)
