@@ -30,38 +30,26 @@
 <br/>
 
 ```cpp
-// S21NEO :: Code running inside client brain
-#include <iostream>
-#include <string>
+#include <stdio.h>
+#include <stdbool.h>
 
-struct NeuralKernel {
-    const char* researcher   = "Md. Asif Hasan (asicoltd)";
-    const char* affiliation  = "M.Sc. CSE @ East West University";
-    const char* callsign     = "S21NEO (Licensed HAM Radio Operator)";
-    int         publications = 3; // Springer LNNS Peer-Reviewed
-};
+typedef struct {
+    const char *shape_on_wall;
+    bool is_the_source;
+} Shadow;
 
-int main() {
-    NeuralKernel sys;
-    std::string pill;
+int main(void) {
+    const char *sunlight = "true form";
+    const char *firelight = sunlight;
 
-    while (true) {
-        // "You take the blue pill — the story ends.
-        //  You take the red pill — you stay in Wonderland,
-        //  and I show you how deep the rabbit hole goes."
-        std::cin >> pill;
+    Shadow wall_flicker = { firelight, false };
+    const char *prisoner_gaze = wall_flicker.shape_on_wall;
 
-        if (pill == "red") {
-            std::cout << "Booting MC-STGAT-IDS, AnchorIDS & DTN Protocols...\n";
-            break;
-        } else if (pill == "blue") {
-            std::cout << "Loading 3D Galaxy Portfolio @ asif.info.bd...\n";
-            break;
-        } else if (pill == "green") {
-            std::cout << "TX on S21NEO :: Edge IoT & Raspberry Pi Telemetry...\n";
-            break;
-        }
+    while (!wall_flicker.is_the_source) {
+        printf("Believing the %s is all that exists...\n", prisoner_gaze);
+        break; /* Until someone turns their head toward the light */
     }
+
     return 0;
 }
 ```
@@ -84,8 +72,8 @@ int main() {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=asicoltd&theme=tokyonight&show_icons=true&hide_border=true&count_private=true&bg_color=0d1117&title_color=00FF41&icon_color=4F8EF7" alt="asicoltd's GitHub Stats" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=asicoltd&theme=tokyonight&show_icons=true&hide_border=true&layout=compact&hide=jupyter%20notebook&langs_count=6&bg_color=0d1117&title_color=00FF41" alt="asicoltd's Top Languages" height="170" />
+<img src="https://github-stats-extended.vercel.app/api?username=asicoltd&theme=tokyonight&show_icons=true&hide_border=true&count_private=true&bg_color=0d1117&title_color=00FF41&icon_color=4F8EF7" alt="asicoltd's GitHub Stats" height="170" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=asicoltd&theme=tokyonight&show_icons=true&hide_border=true&layout=compact&hide=jupyter%20notebook&langs_count=6&bg_color=0d1117&title_color=00FF41" alt="asicoltd's Top Languages" height="170" />
 
 <br/>
 
